@@ -9,6 +9,7 @@ We'll define a simple auth app.
 ### Create the terms
 
 `ar term noun username string`
+
 `ar term noun password securestring`
 
 ### Create Login ARbject
