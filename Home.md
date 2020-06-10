@@ -40,3 +40,6 @@ We'll define a simple auth app.
 
 `ar ws deploy dev`
 
+### Perform an Integration Test
+
+`ar test dev`
