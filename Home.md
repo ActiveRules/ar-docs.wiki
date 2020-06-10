@@ -34,12 +34,12 @@ We'll define a simple auth app.
 
 ### Deploy API
 
-`ar api deploy dev`
+`ar api deploy login dev`
 
 ### Deploy WebSocket API
 
-`ar ws deploy dev`
+`ar ws deploy login dev`
 
 ### Perform an Integration Test
 
-`ar test dev`
+`ar test login dev`
