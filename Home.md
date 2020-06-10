@@ -8,17 +8,17 @@ We'll define a simple auth app.
 
 ### Create the terms
 
-`ar term noun username string`
+`ar term create noun username string`
 
-`ar term noun password securestring`
+`ar term create noun password securestring`
 
 ### Create Login ARbject
 
-`ar arbject login username password`
+`ar arbject create login username password`
 
 ### Create ARbject Handler
 
-`ar handler login`
+`ar handler create login`
 
 ### Create Spec
 
