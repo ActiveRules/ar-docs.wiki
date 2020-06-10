@@ -22,7 +22,7 @@ We'll define a simple auth app.
 
 ### Create Spec
 
-`ar spec login`
+`ar spec login auth auth`
 
 ### Create Environment
 
